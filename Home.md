@@ -10,6 +10,7 @@ After downloading the plug-in, put it in the project Plugins directory.
 You can see examples of C++ sending messages to Blueprint and Blueprint sending messages to C++ in action.
 
 ![image](https://github.com/user-attachments/assets/02cca229-6fd4-4727-8a94-40f95b243561)
+
 WBP_Test: UIBlurprint
 C++TestActor: C++ Actor class for receiving messages
 BP_BluepeintStruct: ontains all message structures
